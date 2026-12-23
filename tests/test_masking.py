@@ -26,6 +26,7 @@ def test_initials():
             "Opens 2026-12-12, BLA-0012, ZIP 01801",
         ),
         (None, ""),
+        ("Application BLA-0000000272", "Application BLA-0000000272"),
     ],
 )
 def test_redact(text, expected):
