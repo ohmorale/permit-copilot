@@ -1,7 +1,7 @@
 """Run check_requirements on every seeded application and compare with the ground truth.
 
 A first, tiny eval: it tests the tool, not the model. Run it after every reseed.
-Run: uv run python scripts/check_requirements_vs_truth.py
+Run: uv run python scripts/tools_vs_truth.py
 """
 
 import asyncio

@@ -1,7 +1,7 @@
 [project]
 name = "permit-copilot"
 version = "0.1.0"
-description = "Add your description here"
+description = "MCP server that helps permit caseworkers see what is blocking an application"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
